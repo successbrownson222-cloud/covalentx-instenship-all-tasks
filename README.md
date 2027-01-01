@@ -43,6 +43,7 @@ Vercel Link (Live App): https://ml-task-02-customer-clustering-qvkw.vercel.app
  Task 3: SVM Cats & Dogs
 Colab Link (Code): [ADD YOUR COLAB LINK HERE - STILL MISSING]
 Vercel Link (Live App): https://ml-task-03-svm-cats-dogs.vercel.app
+https://colab.research.google.com/drive/1DmiRJ-mHkkomt2s24DIAnKgYngto7JGp
 
  Task 4: Hands Gesture Recognition
 Colab Link (Code): https://colab.research.google.com/drive/1eRl7fHmUiaTh8UQ4Hl929K5PA-4ESkp-
